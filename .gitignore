@@ -1,0 +1,13 @@
+*.o
+*.exe
+*.tmp
+tst_*
+
+benchmark_report.txt
+reports.txt
+
+emergency_calls.txt
+ambulances.txt
+hospitals.txt
+locations.txt
+operators.txt
